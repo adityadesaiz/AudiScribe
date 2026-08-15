@@ -1,0 +1,6 @@
+{
+  "name": "AudioScribe",
+  "description": "Upload audio files or record voice to generate accurate text transcripts, chapter breakdowns, actionable summaries, and insights powered by Gemini.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
